@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-arabic: "Amiri", "Traditional Arabic", Georgia, serif;
+  --font-urdu: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", Georgia, serif;
+
+  --color-emerald-sanctuary: #043f2e;
+  --color-emerald-primary: #065f46;
+  --color-emerald-deep: #022c22;
+  --color-emerald-soft: #ecfdf5;
+  --color-emerald-tint: #f2f6f4;
+  --color-canvas-alabaster: #f8faf9;
+  --color-ink-primary: #0e1d17;
+  --color-ink-secondary: #43554d;
+  --color-ink-muted: #64766e;
+  --color-hairline: #dfe7e3;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink-primary);
+    background-color: #ffffff;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+.font-urdu {
+  font-family: var(--font-urdu);
+  direction: rtl;
+  unicode-bidi: isolate;
+  line-height: 2.55;
+  word-spacing: 0.06em;
+}
+
+/* Subtle Islamic geometric micro-tile pattern for featured emerald band */
+.bg-sanctuary-lattice {
+  background-color: #043f2e;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

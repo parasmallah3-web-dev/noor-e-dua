@@ -1,0 +1,6 @@
+{
+  "name": "Noor-e-Dua",
+  "description": "Explore authentic daily Sunnah duas and Quranic supplications with vocalized Arabic text, Urdu and English translations, and Roman Urdu pronunciation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
